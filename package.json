@@ -1,0 +1,12 @@
+{
+  "name": "sau-design",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/generate-manifests.js",
+    "dev": "npx serve ."
+  },
+  "dependencies": {
+    "image-size": "^1.1.1"
+  }
+}
